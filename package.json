@@ -13,11 +13,11 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "next": "15.5.15",
+    "next": "15.5.29",
     "react": "^19",
     "react-dom": "^19",
     "sass": "^1.78.0",
-    "sharp": "^0.33.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.0",
