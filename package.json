@@ -17,7 +17,7 @@
     "react": "^18",
     "react-dom": "^18",
     "sass": "^1.78.0",
-    "sharp": "^0.33.5"
+    "sharp": "^0.35.5"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.0",
